@@ -17,7 +17,7 @@ Making a Air Hockey game for the M:Bit
 > 
 > https://github.com/Jellybean369/air-hockey-resever
 
-> Open this page at [https://jellybean369.github.io/pong-comsept/](https://jellybean369.github.io/pong-comsept/)
+> Open the original page at [https://jellybean369.github.io/pong-comsept/](https://jellybean369.github.io/pong-comsept/)
 
 ## Use as Extension
 

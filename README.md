@@ -1,3 +1,19 @@
+# M:bit Air Hockey
+
+So yeah, I'm doing the sorta impossible. 
+
+Making a Air Hockey game for the M:Bit
+
+> This was aculy made for a School Project, I had to use the radio blocks for this project
+
+> [!NOTE]
+> You will need another Micro:Bit for this to work.
+> 
+> Just the v:Bit (Virtualized Micro:Bit/Micro:Bit simulation) won't cut it,
+> 
+> you will have to flash this to another actual Micro:Bit
+> 
+> https://github.com/Jellybean369/air-hockey-resever
 
 > Open this page at [https://jellybean369.github.io/pong-comsept/](https://jellybean369.github.io/pong-comsept/)
 

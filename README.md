@@ -1,3 +1,5 @@
+> Open this page at: https://jellybean369.github.io/air-hockey-source/
+
 # M:bit Air Hockey
 
 So yeah, I'm doing the sorta impossible. 
